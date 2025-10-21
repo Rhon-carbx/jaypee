@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Home</title>
+		<script src="{% static 'javascript/auth.js' %}"></script>
+		<script src="{% static 'javascript/index.js' %}"></script>
+		<link rel="stylesheet" href="{% static 'css/style.css' %}">
+	</head>
+	<body>
+
+
+		<main class="container">
+			<h1>Welcome</h1>
+			<p>You can <a href="{% url 'login' %}" id="login-link">Log in</a> or <a href="{% url 'signup' %}">Sign up</a>.</p>
+			<div id="user-area"></div>
+		</main>
+
+	</body>
+</html>
+{% endblock %}

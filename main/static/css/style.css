@@ -1,0 +1,37 @@
+body{font-family:Segoe UI,Arial,Helvetica,sans-serif;background:#f6f8fa;color:#111;margin:0;padding:0}
+.container{max-width:760px;margin:40px auto;padding:28px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+h1,h2{margin:0 0 12px}
+label{display:block;margin-top:10px;font-size:14px}
+input{width:100%;padding:8px 10px;margin-top:6px;border:1px solid #dfe3e8;border-radius:4px}
+button{margin-top:16px;padding:10px 14px;background:#0366d6;color:#fff;border:none;border-radius:6px;cursor:pointer}
+button:hover{opacity:.95}
+.message{margin-top:12px;padding:8px;border-radius:6px}
+.message.success{background:#e6ffed;color:#023f16}
+.message.error{background:#ffe6e6;color:#521212}
+#user-area{margin-top:18px}
+a{color:#0366d6}
+
+/* Header */
+.site-header{background:#fff;border-bottom:1px solid #e6e9ee;padding:10px 0;position:sticky;top:0;z-index:50}
+.header-inner{max-width:1100px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;color:#0366d6;text-decoration:none;font-size:18px}
+.nav a{margin-left:18px;color:#334155;text-decoration:none;font-size:15px}
+.nav a:hover{color:#0366d6}
+.nav a#logout-link{color:#e03b3b}
+.nav a#logout-link:hover{opacity:.9}
+
+@media (max-width:640px){
+	.header-inner{padding:0 12px}
+	.nav a{margin-left:10px;font-size:14px}
+	.container{margin:20px 12px;padding:18px}
+}
+
+.site-footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

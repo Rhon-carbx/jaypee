@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <script src="{% static 'javascript/auth.js' %}"></script>
+    <script src="{% static 'javascript/contact.js' %}"></script>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  </head>
+  <body>
+
+    <main class="container">
+      <h1>Contact Us</h1>
+      <p>Questions? Email us at <a href="mailto:info@example.com">info@example.com</a>.</p>
+    </main>
+
+  </body>
+</html>
+{% endblock %}
